@@ -8,7 +8,7 @@
 **A limit order book matching engine in C++, an agent-based market built on it, and an
 honest test of market-making strategies.**
 
-**Website, with an interactive 3D model of the order book:** [acftw.github.io/tickforge](https://acftw.github.io/tickforge/)
+**Website, with an interactive 3D model of the order book:** [tickforge-ivory.vercel.app](https://tickforge-ivory.vercel.app/) (mirror: [acftw.github.io/tickforge](https://acftw.github.io/tickforge/))
 
 * **Matching engine:** price-time priority, about **20 million messages a second**
   (50 ns each), **6.5x faster** than a textbook `std::map` book. It's checked against

@@ -52,7 +52,7 @@ If you open a new Terminal later, run `cd ~/Downloads/tickforge && source .venv/
 
 | Command | What it checks | You should see |
 |---|---|---|
-| `pytest` | 20 Python tests, including the C++ engine vs. an independent Python order book | `20 passed` |
+| `pytest` | 22 Python tests, including the C++ engine vs. an independent Python order book | `22 passed` |
 | `ruff check python tests/python` | Code style and common bugs | `All checks passed!` |
 | `tickforge replicate-as` | The Avellaneda & Stoikov replication | six rows, every `z` between -3 and 3 |
 | `tickforge all --quick` | The whole pipeline end to end on a small study | finishes in seconds; charts go to `results/img_quick/` (the README's charts are untouched) |
